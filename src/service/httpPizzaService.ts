@@ -94,6 +94,10 @@ class HttpPizzaService implements PizzaService {
     return Promise.resolve(result);
   }
 
+  async thisprobablyshouldntbehere(): Promise<void> {
+    return this.callEndpoint("/api/user/me", "DELETE");
+  }
+
   async getUsers(
     page: number = 1,
     limit: number = 10,
