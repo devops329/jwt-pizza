@@ -1,0 +1,16 @@
+name: "AI Code Review"
+description: "Analyze code changes using AI"
+inputs:
+  openai-api-key:
+    description: "OpenAI API Key"
+    required: true
+  github-token:
+    description: "GitHub Token"
+    required: true
+  changed-files:
+    description: "List of changed files"
+    required: true
+
+runs:
+  using: "node20"
+  main: "index.js"
